@@ -18,6 +18,7 @@ PROJECTS = [
         "desc": ["Tags 1,600+ public posts to find why", "customers do or don't book again"],
         "chips": ["n8n", "Gemini", "Vercel"],
         "live": True,
+        "tag": "DEMO",
     },
     {
         "key": "groww",
@@ -26,6 +27,7 @@ PROJECTS = [
         "desc": ["Play Store reviews into a weekly product", "pulse, with human approval via MCP"],
         "chips": ["n8n", "MCP", "Python"],
         "live": True,
+        "tag": "DEMO",
     },
     {
         "key": "rag",
@@ -64,7 +66,7 @@ def project_card(t, p):
         f'<circle cx="{w - 70}" cy="32" r="4" fill="{t["accent"]}"><animate attributeName="opacity" '
         f'values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>'
         f'<text x="{w - 60}" y="36.5" font-family="{FONT}" font-size="12" font-weight="700" letter-spacing="1" '
-        f'fill="{t["accent"]}">LIVE</text>'
+        f'fill="{t["accent"]}">{p.get("tag", "LIVE")}</text>'
         if p.get("live") else ""
     )
     desc = "".join(
