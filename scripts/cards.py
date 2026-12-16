@@ -18,7 +18,6 @@ PROJECTS = [
         "desc": ["Tags 1,600+ public posts to find why", "customers do or don't book again"],
         "chips": ["n8n", "Gemini", "Vercel"],
         "live": True,
-        "tag": "DEMO",
     },
     {
         "key": "groww",

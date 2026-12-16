@@ -20,7 +20,7 @@
 
 - **Product Manager in the making:** NextLeap PM Fellow with PRDs, teardowns and case studies
 - **Engineer by degree** (B.E. Electronics), **data by training** (PG-DBDA, CDAC Pune), **law by choice** (LLB)
-- **Hands-on with customers:** product support at Fynd, sales at Blox, candidate support at Accenture
+- **Hands-on with customers:** Product support at Fynd, Sales at Blox, Candidate support at Accenture
 - **Currently building:** AI-assisted PM workflows and UC lite, my capstone MVP
 - **Open to:** Associate PM / Product Analyst roles, based in Mumbai
 
