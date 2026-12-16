@@ -30,4 +30,26 @@
   <img src="assets/timeline.svg" alt="Career journey: B.E. Electronics 2018 · IIFL Securities intern 2019 · PG Diploma Big Data Analytics 2021 · Full Stack with Python 2022 · Product Support Engineer at Fynd 2023–24 · Relationship Manager at Blox 2024–25 · LLB 2025 · Customer Journey Advisor at Accenture 2025 · NextLeap PM Fellowship 2026" width="90%"/>
 </p>
 
+## Featured work
+
+<p align="center">
+  <a href="https://uc-lite.vercel.app"><img src="assets/card-uc-lite.svg" alt="UC lite: capstone MVP, an AI rebooking flow for Urban Company" width="49%"/></a>
+  <a href="https://github.com/pranaybhatkar/uc-engine-front"><img src="assets/card-uc-engine.svg" alt="UC Repeat-Booking Discovery Engine" width="49%"/></a>
+  <a href="https://github.com/pranaybhatkar/m5-groww-review-pulse-MCP-workflow"><img src="assets/card-groww.svg" alt="Groww Review Pulse: AI workflow with MCP" width="49%"/></a>
+  <a href="https://github.com/pranaybhatkar/rag-chatbot-demo"><img src="assets/card-rag.svg" alt="Facts-only Mutual Fund Assistant: RAG chatbot" width="49%"/></a>
+</p>
+
+### More builds
+
+<p align="center">
+  <a href="https://github.com/pranaybhatkar/calendar_assistant_pb"><img src="assets/card-calendar.svg" alt="Calendar Assistant" width="49%"/></a>
+  <a href="https://github.com/pranaybhatkar/tutor_module"><img src="assets/card-tutor.svg" alt="Tutor Module" width="49%"/></a>
+  <a href="https://github.com/pranaybhatkar/zomato-lite"><img src="assets/card-zomato.svg" alt="Zomato lite" width="49%"/></a>
+  <a href="https://github.com/pranaybhatkar/weather-mood-app"><img src="assets/card-weather.svg" alt="Weather Mood" width="49%"/></a>
+</p>
+
+<p align="center">
+  <a href="https://nextleap.app/portfolio/pranay-bhatkar-sl3f"><img src="assets/card-portfolio.svg" alt="PM Portfolio on NextLeap: PRDs, teardowns and case studies" width="98%"/></a>
+</p>
+
 <!-- The colour theme changes every 2 weeks: see .github/workflows/rotate-theme.yml -->
