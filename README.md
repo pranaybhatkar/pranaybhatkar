@@ -52,4 +52,20 @@
   <a href="https://nextleap.app/portfolio/pranay-bhatkar-sl3f"><img src="assets/card-portfolio.svg" alt="PM Portfolio on NextLeap: PRDs, teardowns and case studies" width="98%"/></a>
 </p>
 
+## Toolkit
+
+<p align="center">
+  <img src="assets/toolkit.svg" alt="Toolkit: product craft (PRDs, KPI trees, user research, competitor analysis, wireframing, teardowns); design and prototyping (Figma, Whimsical, Lovable); AI and automation (n8n, MCP, Gemini, Groq, RAG, ChromaDB); build and ship (Next.js, Streamlit, Vercel, Neon, Cursor, Postman, Git); languages and data (Python, SQL, JavaScript, HTML/CSS, C++, MongoDB)" width="98%"/>
+</p>
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranaybhatkar/pranaybhatkar/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pranaybhatkar/pranaybhatkar/output/snake-light.svg"/>
+    <img src="https://raw.githubusercontent.com/pranaybhatkar/pranaybhatkar/output/snake-dark.svg" alt="Animation travelling across my GitHub contribution grid" width="100%"/>
+  </picture>
+</p>
+
 <!-- The colour theme changes every 2 weeks: see .github/workflows/rotate-theme.yml -->

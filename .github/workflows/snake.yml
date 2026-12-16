@@ -1,0 +1,40 @@
+name: Contribution animation
+
+# Redraws the animation that travels across the contribution grid,
+# once a day, in the current theme's colours.
+on:
+  schedule:
+    - cron: "0 1 * * *"   # daily, 06:30 IST
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["scripts/themes.py", ".github/workflows/snake.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick this fortnight's colours
+        id: colors
+        run: python scripts/snake_colors.py
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?${{ steps.colors.outputs.dark }}
+            dist/snake-light.svg?${{ steps.colors.outputs.light }}
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

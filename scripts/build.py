@@ -12,6 +12,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from themes import THEMES, ROTATION  # noqa: E402
 from parts import typing, quote, button, BUTTONS  # noqa: E402
 from timeline import timeline  # noqa: E402
+from toolkit import toolkit  # noqa: E402
 from cards import PROJECTS, SMALL, project_card, small_card, portfolio_card  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -111,6 +112,7 @@ def main():
     for p in SMALL:
         (ASSETS / f"card-{p['key']}.svg").write_text(small_card(t, p))
     (ASSETS / "card-portfolio.svg").write_text(portfolio_card(t))
+    (ASSETS / "toolkit.svg").write_text(toolkit(t))
     for key, label in BUTTONS:
         (ASSETS / f"btn-{key}.svg").write_text(button(t, key, label))
     print(f"Built assets in theme: {t['name']}")
