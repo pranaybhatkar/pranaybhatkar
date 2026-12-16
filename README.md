@@ -43,7 +43,7 @@
 
 <p align="center">
   <a href="https://github.com/pranaybhatkar/calendar_assistant_pb"><img src="assets/card-calendar.svg" alt="Calendar Assistant" width="49%"/></a>
-  <a href="https://github.com/pranaybhatkar/tutor_module"><img src="assets/card-tutor.svg" alt="Tutor Module" width="49%"/></a>
+  <a href="https://tutormodule-pranay-b-portfolio.streamlit.app"><img src="assets/card-tutor.svg" alt="Tutor Module" width="49%"/></a>
   <a href="https://zomato-lite-beryl-omega.vercel.app/"><img src="assets/card-zomato.svg" alt="Zomato lite" width="49%"/></a>
   <a href="https://weather-mood-app-theta.vercel.app/"><img src="assets/card-weather.svg" alt="Weather Mood" width="49%"/></a>
 </p>
