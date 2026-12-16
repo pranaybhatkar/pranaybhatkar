@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="46" viewBox="0 0 178 46">
+  <rect x="1" y="1" width="176" height="44" rx="23" fill="#3A1F4A" stroke="#F59E0B" stroke-width="1.5"/>
+  <g transform="translate(18 13)"><rect x="2" y="2" width="7" height="7" rx="1.5" fill="none" stroke="#F59E0B" stroke-width="2"/><rect x="11" y="2" width="7" height="7" rx="1.5" fill="none" stroke="#F59E0B" stroke-width="2"/><rect x="2" y="11" width="7" height="7" rx="1.5" fill="none" stroke="#F59E0B" stroke-width="2"/><rect x="11" y="11" width="7" height="7" rx="1.5" fill="#F59E0B"/></g>
+  <text x="48" y="29" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFF7ED">PM Portfolio</text>
+</svg>
