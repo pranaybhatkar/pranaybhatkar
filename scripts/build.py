@@ -9,7 +9,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from themes import THEMES, ROTATION, HOURS_PER_THEME  # noqa: E402
+from themes import THEMES, ROTATION, HOURS_PER_THEME, PERMANENT_THEME  # noqa: E402
 from parts import typing, quote, button, BUTTONS  # noqa: E402
 from timeline import timeline  # noqa: E402
 from toolkit import toolkit  # noqa: E402
@@ -23,6 +23,8 @@ FONT = "'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
 def pick_theme():
     if len(sys.argv) > 1 and sys.argv[1] in THEMES:
         return sys.argv[1]
+    if PERMANENT_THEME:
+        return PERMANENT_THEME
     # 4-hour slots counted from midnight UTC on 16 Dec 2026.
     start = datetime.datetime(2026, 12, 16, tzinfo=datetime.timezone.utc)
     now = datetime.datetime.now(datetime.timezone.utc)
@@ -118,7 +120,7 @@ def footer(t):
     <path class="w1" d="{wave_path(w, h, 46, 14, 200)}" fill="{t["wave1"]}" opacity="0.85"/>
     <path class="w2" d="{wave_path(w, h, 66, 10, 150)}" fill="url(#sea)"/>
     <text x="{w / 2}" y="118" text-anchor="middle" font-family="{FONT}" font-size="20" fill="{t["text"]}">Thanks for stopping by <tspan fill="{t["primary"]}">·</tspan> let&#8217;s build products people come back to</text>
-    <text x="{w / 2}" y="146" text-anchor="middle" font-family="{FONT}" font-size="13" letter-spacing="2" fill="{t["muted"]}">THEME: {t["name"].upper()} · CHANGES EVERY 4 HOURS</text>
+    <text x="{w / 2}" y="146" text-anchor="middle" font-family="{FONT}" font-size="13" letter-spacing="2" fill="{t["muted"]}">MUMBAI, INDIA</text>
   </g>
 </svg>
 '''

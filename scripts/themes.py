@@ -50,5 +50,10 @@ THEMES = {
     },
 }
 
+# The profile always uses PERMANENT_THEME. The other themes stay here so they
+# can be used again: set PERMANENT_THEME to another key, or set it to None to
+# go back to rotating through ROTATION every HOURS_PER_THEME hours (then also
+# switch the schedule back on in .github/workflows/rotate-theme.yml).
+PERMANENT_THEME = "github-green"
 ROTATION = ["saffron-dusk", "midnight-indigo", "forest-mint", "github-green"]
 HOURS_PER_THEME = 4

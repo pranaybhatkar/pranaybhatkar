@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
   <defs>
     <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1A1F4A"/><stop offset="1" stop-color="#0B1021"/>
+      <stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1200" height="170" rx="18"/></clipPath>
   </defs>
@@ -11,9 +11,9 @@
     @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
   </style>
   <g clip-path="url(#frame)">
-    <path class="w1" d="M0 46 Q100.0 32 200 46 Q300.0 60 400 46 Q500.0 32 600 46 Q700.0 60 800 46 Q900.0 32 1000 46 Q1100.0 60 1200 46 Q1300.0 32 1400 46 Q1500.0 60 1600 46 Q1700.0 32 1800 46 Q1900.0 60 2000 46 Q2100.0 32 2200 46 Q2300.0 60 2400 46 L2400 170 L0 170 Z" fill="#232A63" opacity="0.85"/>
+    <path class="w1" d="M0 46 Q100.0 32 200 46 Q300.0 60 400 46 Q500.0 32 600 46 Q700.0 60 800 46 Q900.0 32 1000 46 Q1100.0 60 1200 46 Q1300.0 32 1400 46 Q1500.0 60 1600 46 Q1700.0 32 1800 46 Q1900.0 60 2000 46 Q2100.0 32 2200 46 Q2300.0 60 2400 46 L2400 170 L0 170 Z" fill="#0E4429" opacity="0.85"/>
     <path class="w2" d="M0 66 Q75.0 56 150 66 Q225.0 76 300 66 Q375.0 56 450 66 Q525.0 76 600 66 Q675.0 56 750 66 Q825.0 76 900 66 Q975.0 56 1050 66 Q1125.0 76 1200 66 Q1275.0 56 1350 66 Q1425.0 76 1500 66 Q1575.0 56 1650 66 Q1725.0 76 1800 66 Q1875.0 56 1950 66 Q2025.0 76 2100 66 Q2175.0 56 2250 66 Q2325.0 76 2400 66 L2400 170 L0 170 Z" fill="url(#sea)"/>
-    <text x="600.0" y="118" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#EEF2FF">Thanks for stopping by <tspan fill="#6C63FF">·</tspan> let&#8217;s build products people come back to</text>
-    <text x="600.0" y="146" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="2" fill="#A5B4FC">THEME: MIDNIGHT INDIGO · CHANGES EVERY 4 HOURS</text>
+    <text x="600.0" y="118" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#E6EDF3">Thanks for stopping by <tspan fill="#39D353">·</tspan> let&#8217;s build products people come back to</text>
+    <text x="600.0" y="146" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="2" fill="#9BE9A8">MUMBAI, INDIA</text>
   </g>
 </svg>

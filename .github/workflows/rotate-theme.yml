@@ -1,11 +1,16 @@
-name: Rotate profile theme
+name: Rebuild profile theme
 
-# Runs every 4 hours and switches to the next theme:
-# Saffron Dusk -> Midnight Indigo -> Forest Mint -> GitHub Green.
+# The profile now uses one permanent theme (PERMANENT_THEME in
+# scripts/themes.py), so this only runs when a theme file changes, or by hand
+# from the Actions tab. To bring back the 4-hour rotation, set
+# PERMANENT_THEME = None and add this under "on:":
+#   schedule:
+#     - cron: "5 */4 * * *"
 on:
-  schedule:
-    - cron: "5 */4 * * *"   # 5 minutes after each 4-hour slot starts (UTC)
-  workflow_dispatch: {}     # lets you run it by hand from the Actions tab
+  push:
+    branches: [main]
+    paths: ["scripts/**"]
+  workflow_dispatch: {}
 
 permissions:
   contents: write

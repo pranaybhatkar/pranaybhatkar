@@ -1,10 +1,10 @@
 name: Contribution animation
 
 # Redraws the animation that travels across the contribution grid,
-# every 4 hours, in the current theme's colours.
+# every 6 hours, in the current theme's colours.
 on:
   schedule:
-    - cron: "10 */4 * * *"   # every 4 hours, just after the theme switch
+    - cron: "10 */6 * * *"   # every 6 hours
   workflow_dispatch: {}
   push:
     branches: [main]
