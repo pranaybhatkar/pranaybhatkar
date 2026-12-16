@@ -99,6 +99,30 @@ def banner(t):
 '''
 
 
+def footer(t):
+    w, h = 1200, 170
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="{t["bg2"]}"/><stop offset="1" stop-color="{t["bg1"]}"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="{w}" height="{h}" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .w1 {{ animation: slide 16s linear infinite; }}
+    .w2 {{ animation: slide 11s linear infinite reverse; }}
+    @keyframes slide {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-{w}px); }} }}
+  </style>
+  <g clip-path="url(#frame)">
+    <path class="w1" d="{wave_path(w, h, 46, 14, 200)}" fill="{t["wave1"]}" opacity="0.85"/>
+    <path class="w2" d="{wave_path(w, h, 66, 10, 150)}" fill="url(#sea)"/>
+    <text x="{w / 2}" y="118" text-anchor="middle" font-family="{FONT}" font-size="20" fill="{t["text"]}">Thanks for stopping by <tspan fill="{t["primary"]}">·</tspan> let&#8217;s build products people come back to</text>
+    <text x="{w / 2}" y="146" text-anchor="middle" font-family="{FONT}" font-size="13" letter-spacing="2" fill="{t["muted"]}">THEME: {t["name"].upper()} · CHANGES EVERY 2 WEEKS</text>
+  </g>
+</svg>
+'''
+
+
 def main():
     key = pick_theme()
     t = THEMES[key]
@@ -113,6 +137,7 @@ def main():
         (ASSETS / f"card-{p['key']}.svg").write_text(small_card(t, p))
     (ASSETS / "card-portfolio.svg").write_text(portfolio_card(t))
     (ASSETS / "toolkit.svg").write_text(toolkit(t))
+    (ASSETS / "footer.svg").write_text(footer(t))
     for key, label in BUTTONS:
         (ASSETS / f"btn-{key}.svg").write_text(button(t, key, label))
     print(f"Built assets in theme: {t['name']}")

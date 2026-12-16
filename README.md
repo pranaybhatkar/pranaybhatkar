@@ -68,4 +68,10 @@
   </picture>
 </p>
 
+<br/>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Thanks for stopping by · let's build products people come back to" width="100%"/>
+</p>
+
 <!-- The colour theme changes every 2 weeks: see .github/workflows/rotate-theme.yml -->
