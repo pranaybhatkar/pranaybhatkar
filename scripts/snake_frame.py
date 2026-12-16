@@ -15,6 +15,7 @@ from build import pick_theme  # noqa: E402
 
 FONT = "'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
 DIST = pathlib.Path("dist")
+OUT = pathlib.Path("out")  # dist/ is read-only after the generator runs
 USER = os.environ.get("GH_USER", "pranaybhatkar")
 CELL = 16  # spacing of the grid in the generated animation
 
@@ -103,9 +104,9 @@ def main():
     n_cols = len(set(re.findall(r'<rect[^>]*?x="(\d+)"', sample))) or 53
     cal = fetch_calendar()
     weeks, total = cal if cal else (fallback_weeks(n_cols), None)
+    OUT.mkdir(exist_ok=True)
     for name, dark in srcs.items():
-        p = DIST / name
-        p.write_text(frame(p, dark, weeks, total))
+        (OUT / name).write_text(frame(DIST / name, dark, weeks, total))
     print(f"Framed {len(srcs)} files; weeks={len(weeks)} total={total}")
 
 
