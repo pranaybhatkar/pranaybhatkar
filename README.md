@@ -34,7 +34,7 @@
 
 <p align="center">
   <a href="https://uc-lite.vercel.app"><img src="assets/card-uc-lite.svg" alt="UC lite: capstone MVP, an AI rebooking flow for Urban Company" width="49%"/></a>
-  <a href="https://github.com/pranaybhatkar/uc-engine-front"><img src="assets/card-uc-engine.svg" alt="UC Repeat-Booking Discovery Engine" width="49%"/></a>
+  <a href="https://uc-engine-front.vercel.app/"><img src="assets/card-uc-engine.svg" alt="UC Repeat-Booking Discovery Engine" width="49%"/></a>
   <a href="https://github.com/pranaybhatkar/m5-groww-review-pulse-MCP-workflow"><img src="assets/card-groww.svg" alt="Groww Review Pulse: AI workflow with MCP" width="49%"/></a>
   <a href="https://github.com/pranaybhatkar/rag-chatbot-demo"><img src="assets/card-rag.svg" alt="Facts-only Mutual Fund Assistant: RAG chatbot" width="49%"/></a>
 </p>
