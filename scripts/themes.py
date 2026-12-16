@@ -34,7 +34,21 @@ THEMES = {
         "wave1": "#1A4A3E",
         "wave2": "#22594B",
     },
+    "github-green": {
+        "name": "GitHub Green",
+        "bg1": "#0D1117",   # GitHub's page background
+        "bg2": "#161B22",   # GitHub's card background
+        "primary": "#39D353",  # brightest contribution green
+        "accent": "#4493F8",   # GitHub link blue
+        "text": "#E6EDF3",
+        "muted": "#9BE9A8",
+        "wave1": "#0E4429",
+        "wave2": "#006D32",
+        # exact contribution-calendar colours, used by the activity grid
+        "dots_dark": ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"],
+        "dots_light": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"],
+    },
 }
 
-# Order of rotation: Saffron Dusk is the home theme.
-ROTATION = ["saffron-dusk", "midnight-indigo", "forest-mint"]
+ROTATION = ["saffron-dusk", "midnight-indigo", "forest-mint", "github-green"]
+HOURS_PER_THEME = 4

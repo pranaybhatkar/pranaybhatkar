@@ -1,10 +1,10 @@
 name: Contribution animation
 
 # Redraws the animation that travels across the contribution grid,
-# once a day, in the current theme's colours.
+# every 4 hours, in the current theme's colours.
 on:
   schedule:
-    - cron: "0 1 * * *"   # daily, 06:30 IST
+    - cron: "10 */4 * * *"   # every 4 hours, just after the theme switch
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pick this fortnight's colours
+      - name: Pick this slot's colours
         id: colors
         run: python scripts/snake_colors.py
       - uses: Platane/snk@v3
@@ -33,7 +33,7 @@ jobs:
       - name: Add numbers, months and weekdays
         run: python scripts/snake_frame.py
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
           GH_USER: ${{ github.repository_owner }}
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4

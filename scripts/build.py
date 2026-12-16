@@ -1,15 +1,15 @@
 """Builds the profile's SVG assets in the chosen theme.
 
 Usage: python scripts/build.py [theme-key]
-With no key, the theme is picked from the current 2-week period, so the
-profile switches theme every 14 days.
+With no key, the theme is picked from the current 4-hour slot, cycling
+through all themes in ROTATION.
 """
 import datetime
 import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from themes import THEMES, ROTATION  # noqa: E402
+from themes import THEMES, ROTATION, HOURS_PER_THEME  # noqa: E402
 from parts import typing, quote, button, BUTTONS  # noqa: E402
 from timeline import timeline  # noqa: E402
 from toolkit import toolkit  # noqa: E402
@@ -21,12 +21,13 @@ FONT = "'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
 
 
 def pick_theme():
-    if len(sys.argv) > 1:
+    if len(sys.argv) > 1 and sys.argv[1] in THEMES:
         return sys.argv[1]
-    # Fortnights counted from Monday 14 Dec 2026, when Saffron Dusk starts.
-    start = datetime.date(2026, 12, 14)
-    period = (datetime.date.today() - start).days // 14
-    return ROTATION[period % len(ROTATION)]
+    # 4-hour slots counted from midnight UTC on 16 Dec 2026.
+    start = datetime.datetime(2026, 12, 16, tzinfo=datetime.timezone.utc)
+    now = datetime.datetime.now(datetime.timezone.utc)
+    slot = int((now - start).total_seconds() // (HOURS_PER_THEME * 3600))
+    return ROTATION[slot % len(ROTATION)]
 
 
 def wave_path(width, height, base, amp, length):
@@ -117,7 +118,7 @@ def footer(t):
     <path class="w1" d="{wave_path(w, h, 46, 14, 200)}" fill="{t["wave1"]}" opacity="0.85"/>
     <path class="w2" d="{wave_path(w, h, 66, 10, 150)}" fill="url(#sea)"/>
     <text x="{w / 2}" y="118" text-anchor="middle" font-family="{FONT}" font-size="20" fill="{t["text"]}">Thanks for stopping by <tspan fill="{t["primary"]}">·</tspan> let&#8217;s build products people come back to</text>
-    <text x="{w / 2}" y="146" text-anchor="middle" font-family="{FONT}" font-size="13" letter-spacing="2" fill="{t["muted"]}">THEME: {t["name"].upper()} · CHANGES EVERY 2 WEEKS</text>
+    <text x="{w / 2}" y="146" text-anchor="middle" font-family="{FONT}" font-size="13" letter-spacing="2" fill="{t["muted"]}">THEME: {t["name"].upper()} · CHANGES EVERY 4 HOURS</text>
   </g>
 </svg>
 '''

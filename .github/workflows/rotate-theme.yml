@@ -1,11 +1,10 @@
 name: Rotate profile theme
 
-# Runs every Monday; the build script switches theme every 2 weeks
-# (Saffron Dusk -> Midnight Indigo -> Forest Mint), so only every
-# second run changes anything.
+# Runs every 4 hours and switches to the next theme:
+# Saffron Dusk -> Midnight Indigo -> Forest Mint -> GitHub Green.
 on:
   schedule:
-    - cron: "30 0 * * 1"   # Monday 06:00 IST
+    - cron: "5 */4 * * *"   # 5 minutes after each 4-hour slot starts (UTC)
   workflow_dispatch: {}     # lets you run it by hand from the Actions tab
 
 permissions:
@@ -19,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build assets in this fortnight's theme
+      - name: Build assets in this slot's theme
         run: python scripts/build.py
       - name: Commit if the theme changed
         run: |
@@ -27,7 +26,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets
           if git diff --cached --quiet; then
-            echo "Theme unchanged this week."
+            echo "Theme unchanged."
           else
             git commit -m "Rotate profile theme"
             git push
