@@ -36,7 +36,7 @@
   <a href="https://uc-lite.vercel.app"><img src="assets/card-uc-lite.svg" alt="UC lite: capstone MVP, an AI rebooking flow for Urban Company" width="49%"/></a>
   <a href="https://uc-engine-front.vercel.app/"><img src="assets/card-uc-engine.svg" alt="UC Repeat-Booking Discovery Engine" width="49%"/></a>
   <a href="https://github.com/pranaybhatkar/m5-groww-review-pulse-MCP-workflow"><img src="assets/card-groww.svg" alt="Groww Review Pulse: AI workflow with MCP" width="49%"/></a>
-  <a href="https://github.com/pranaybhatkar/rag-chatbot-demo"><img src="assets/card-rag.svg" alt="Facts-only Mutual Fund Assistant: RAG chatbot" width="49%"/></a>
+  <a href="https://rag-chatbot-demo-m4-pb.streamlit.app/"><img src="assets/card-rag.svg" alt="Facts-only Mutual Fund Assistant: RAG chatbot" width="49%"/></a>
 </p>
 
 ### More builds
@@ -44,8 +44,8 @@
 <p align="center">
   <a href="https://github.com/pranaybhatkar/calendar_assistant_pb"><img src="assets/card-calendar.svg" alt="Calendar Assistant" width="49%"/></a>
   <a href="https://github.com/pranaybhatkar/tutor_module"><img src="assets/card-tutor.svg" alt="Tutor Module" width="49%"/></a>
-  <a href="https://github.com/pranaybhatkar/zomato-lite"><img src="assets/card-zomato.svg" alt="Zomato lite" width="49%"/></a>
-  <a href="https://github.com/pranaybhatkar/weather-mood-app"><img src="assets/card-weather.svg" alt="Weather Mood" width="49%"/></a>
+  <a href="https://zomato-lite-beryl-omega.vercel.app/"><img src="assets/card-zomato.svg" alt="Zomato lite" width="49%"/></a>
+  <a href="https://weather-mood-app-theta.vercel.app/"><img src="assets/card-weather.svg" alt="Weather Mood" width="49%"/></a>
 </p>
 
 <p align="center">
